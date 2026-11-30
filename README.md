@@ -37,3 +37,10 @@ Related SigmaOS **Office** repositories:
 - [SigmaOS-iloveapi](../SigmaOS-iloveapi/README.md) — SigmaOS iLoveAPI / PDF & media utilities
 - [SigmaOS-libreoffice](../SigmaOS-libreoffice/README.md) — SigmaOS LibreOffice integration
 - [SigmaOS-onlyoffice](../SigmaOS-onlyoffice/README.md) — SigmaOS OnlyOffice integration
+
+## Commands
+
+`sigmaos-craft` — Crafting system.
+
+- `inventory/recipes/craftable/craft/give/init/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
