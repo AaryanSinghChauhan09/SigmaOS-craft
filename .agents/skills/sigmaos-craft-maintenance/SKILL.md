@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-maintenance
-description: Maintain SigmaOS-craft (sigmaos): Maintain SigmaOS-craft implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-craft (sigmaos): Maintain SigmaOS-craft implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-craft Maintenance & Parity Skill
