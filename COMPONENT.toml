@@ -1,5 +1,6 @@
 [component]
 name = "craft"
+description = "CLI for sigmaos-craft"
 id = "sigmaos-craft"
 kind = "component"
 license = "GPL-3.0-or-later"
