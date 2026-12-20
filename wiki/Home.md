@@ -1,6 +1,6 @@
 # SigmaOS-craft
 
-SigmaOS -craft component.
+CLI for sigmaos-craft.
 
 ## Overview
 
