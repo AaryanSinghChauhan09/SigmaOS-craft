@@ -1,6 +1,6 @@
 # SigmaOS-craft Component Wiki
 
-SigmaOS SigmaOS-craft component
+CLI for sigmaos-craft
 
 ## Overview
 
