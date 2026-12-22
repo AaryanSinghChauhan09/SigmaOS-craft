@@ -1,10 +1,10 @@
 # SigmaOS-craft Component Wiki
 
-CLI for sigmaos-craft
+Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence
 
 ## Overview
 
-SigmaOS-craft is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-craft`
 

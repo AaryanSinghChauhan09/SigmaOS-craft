@@ -1,10 +1,10 @@
 # SigmaOS-craft
 
-CLI for sigmaos-craft.
+Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence.
 
 ## Overview
 
-`SigmaOS-craft` — CLI for sigmaos-craft. It follows the fleet-wide
+`SigmaOS-craft` — Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -3,7 +3,7 @@ name = "sigmaos-craft"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "CLI for sigmaos-craft"
+description = "Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }

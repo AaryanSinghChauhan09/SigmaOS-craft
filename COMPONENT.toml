@@ -1,6 +1,6 @@
 [component]
 name = "craft"
-description = "CLI for sigmaos-craft"
+description = "Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence"
 id = "sigmaos-craft"
 kind = "component"
 license = "GPL-3.0-or-later"
