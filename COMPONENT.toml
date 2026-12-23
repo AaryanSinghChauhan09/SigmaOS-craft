@@ -1,5 +1,5 @@
 [component]
-name = "craft"
+name = "SigmaOS-craft"
 description = "Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence"
 id = "sigmaos-craft"
 kind = "component"
