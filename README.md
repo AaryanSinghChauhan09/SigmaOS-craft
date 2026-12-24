@@ -36,9 +36,9 @@ Wiki documentation is available in the SigmaOS Wiki Staging repository:
 Related SigmaOS **Office** repositories:
 
 - [SigmaOS-betteroffice](https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice) — Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format
-- [SigmaOS-genoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice) — SigmaOS office-document suite meta-component — docs, HTML, Markdown, PDF, sheets, slides
+- [SigmaOS-genoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice) — Office-document suite meta-component — docs, HTML, Markdown, PDF, sheets, slides
 - [SigmaOS-iloveapi](https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi) — iLoveAPI client library
-- [SigmaOS-onlyoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice) — SigmaOS integration for ONLYOFFICE editors: package management, config deployment, and CLI helpers.
+- [SigmaOS-onlyoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice) — Integration for ONLYOFFICE editors: package management, config deployment, and CLI helpers.
 
 ## Commands
 
