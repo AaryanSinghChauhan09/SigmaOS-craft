@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persis
- Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persis
+ SigmaOS component: Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persis
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
