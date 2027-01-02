@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [craft_Wiki](craft_Wiki.md) — SigmaOS-craft Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-craft — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-craft — Regression Matrix
 - [SIGMAOS-CRAFT_Wiki](SIGMAOS-CRAFT_Wiki.md) — SigmaOS-SigmaOS-craft Component Wiki
 
