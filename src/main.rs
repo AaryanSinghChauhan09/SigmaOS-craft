@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! CLI for sigmaos-craft.
 
 use clap::{Parser, Subcommand};
